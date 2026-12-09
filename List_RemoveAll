@@ -1,0 +1,19 @@
+using System;
+using System.Collections.Generic;
+class HelloWorld {
+  static void Main() {
+    List<int> health = new List<int>
+    {
+        20,30,40,50
+    };
+    
+    health.RemoveAll(x=>x>40);
+    
+    foreach(int h in health)
+    {
+        Console.WriteLine(h);
+    }
+    
+    
+  }
+}
