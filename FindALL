@@ -1,0 +1,18 @@
+//FindAll
+using System;
+using System.Collections.Generic;
+class HelloWorld {
+  static void Main() {
+    List<int> a1 = new List<int>
+    {
+        20,30,40,50
+    };
+    
+    List<int> a2 = a1.FindAll(x=>x>40);
+    
+    foreach(int i in a2)
+    {
+        Console.WriteLine(i);
+    }
+  }
+}
