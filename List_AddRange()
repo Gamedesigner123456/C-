@@ -1,0 +1,24 @@
+
+using System;
+using System.Collections.Generic;
+class HelloWorld {
+  static void Main() {
+    
+    List<string> weapons = new List<string>()
+    {
+        "Axe","Gun"
+    };
+    
+    List<string> newweapons = new List<string>()
+    {
+        "Awm","M82B"
+    };
+    
+    weapons.AddRange(newweapons);
+    
+    foreach(string i in weapons)
+    {
+        Console.WriteLine(i);
+    }
+  }
+}
