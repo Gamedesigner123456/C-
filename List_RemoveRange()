@@ -1,0 +1,21 @@
+
+using System;
+using System.Collections.Generic;
+class HelloWorld {
+  static void Main() {
+    
+    List<string> weapons = new List<string>()
+    {
+        "Axe","Gun"
+    };
+    
+
+    
+    weapons.RemoveRange(0,1);
+    
+    foreach(string i in weapons)
+    {
+        Console.WriteLine(i);
+    }
+  }
+}
