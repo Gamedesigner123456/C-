@@ -1,0 +1,14 @@
+
+using System;
+using System.Collections.Generic;
+class HelloWorld {
+  static void Main() {
+    
+    List<string> weapons = new List<string>()
+    {
+        "Axe","Gun"
+    };
+   Console.WriteLine("Count :"+weapons.Count);
+    Console.WriteLine("Count :"+weapons.Capacity);
+  }
+}
