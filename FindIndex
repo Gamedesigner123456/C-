@@ -4,7 +4,7 @@ class HelloWorld {
   static void Main() {
     List<int> a1 = new List<int>
     {
-        20,30,40,50
+        20,30,40,60
     };
     
     int index = a1.FindIndex(x=>x>30);
