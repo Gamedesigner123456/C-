@@ -11,7 +11,7 @@ class HelloWorld {
     
     List<string> newweapons = new List<string>()
     {
-        "Awm","M82B"
+        "Awm","ump"
     };
     
     weapons.AddRange(newweapons);
