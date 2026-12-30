@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class Item : MonoBehaviour
+public class Item 
 {
    
    public string itemName;
@@ -11,17 +11,18 @@ public class Item : MonoBehaviour
    public int itemDefence;
    public int itemQuantity;
 
-    public Item(string name, string type, int damage, int defence, int quantiy)
+     public Item(string name, string description , string type, int damage, int defence, int quantiy)
    {
 
        itemName        = name;
+       itemDescription = description;
        itemType        = type;
 
        itemDamage      = damage;
        itemDefence     = defence;
        itemQuantity    = quantiy;
 
-
+       
    }
    
 }
