@@ -26,3 +26,26 @@ public class Item
    }
    
 }
+
+public class  Test : MonoBehaviour
+{
+
+  void Start()
+  {
+    Item Sword =  new Item
+    (
+      "Knife","Sharp","mini-weapon",10,0,1
+    );
+
+    Item Potion = new Item(
+    "Health Potion",
+    "Restores health",
+    "Potion",
+    0,
+    0,
+    3
+    );
+    
+
+  }
+}
