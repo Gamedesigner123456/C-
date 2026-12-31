@@ -20,6 +20,16 @@ public class InventoryManager : MonoBehaviour
     );
    items.Add(Sword);
    items.Add(Potion);
+   bool result = items.Remove(Sword);
+   Debug.Log(result);
+
+   bool check = items.Contains(Sword);
+   Debug.Log(check);
    Debug.Log(items.Count);
+
+   foreach (Item item in items)
+   {
+    Debug.Log(item.itemName);
+   }
    }
 }
