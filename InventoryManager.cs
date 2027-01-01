@@ -55,5 +55,8 @@ public class InventoryManager : MonoBehaviour
     {
       Debug.Log(item.itemName);
     }
+
+      Item result = items.Find(item=>item.itemName == "GoldenKnife");
+      Debug.Log(result.itemName);
    }
 }
