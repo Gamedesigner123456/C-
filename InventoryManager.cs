@@ -40,5 +40,20 @@ public class InventoryManager : MonoBehaviour
 
       items.RemoveAt(1);
    Debug.Log(items[1].itemName);
+
+      List<Item> reward=  new List<Item>();
+
+   Item GoldenSword = new Item("GoldenKnife","sharp and rare","weapon",60,0,2);
+    Item GBow = new Item("bow","long-range","Weapon",50,0,1);
+
+    reward.Add(GoldenSword);
+    reward.Add(GBow);
+
+    items.AddRange(reward);
+
+    foreach(Item item in items)
+    {
+      Debug.Log(item.itemName);
+    }
    }
 }
