@@ -20,8 +20,7 @@ public class InventoryManager : MonoBehaviour
     );
    items.Add(Sword);
    items.Add(Potion);
-   bool result = items.Remove(Sword);
-   Debug.Log(result);
+   
 
    bool check = items.Contains(Sword);
    Debug.Log(check);
@@ -31,5 +30,7 @@ public class InventoryManager : MonoBehaviour
    {
     Debug.Log(item.itemName);
    }
+      Debug.Log(items[0].itemName);
+   Debug.Log(items[1].itemName);
    }
 }
