@@ -58,5 +58,11 @@ public class InventoryManager : MonoBehaviour
 
       Item result = items.Find(item=>item.itemName == "GoldenKnife");
       Debug.Log(result.itemName);
+
+       List<Item> result = items.FindAll(item=>item.itemType == "weapon");
+      foreach (Item r in result)
+      {
+        Debug.Log(r.itemName);
+      }
    }
 }
