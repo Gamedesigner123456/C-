@@ -32,5 +32,10 @@ public class InventoryManager : MonoBehaviour
    }
       Debug.Log(items[0].itemName);
    Debug.Log(items[1].itemName);
+
+      Item Bow = new Item("bow","long-range","Weapon",50,0,1);
+
+   items.Insert(1,Bow);
+   Debug.Log(items[1].itemName);
    }
 }
