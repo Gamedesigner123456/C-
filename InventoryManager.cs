@@ -37,5 +37,8 @@ public class InventoryManager : MonoBehaviour
 
    items.Insert(1,Bow);
    Debug.Log(items[1].itemName);
+
+      items.RemoveAt(1);
+   Debug.Log(items[1].itemName);
    }
 }
