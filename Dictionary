@@ -23,6 +23,8 @@ public class InventoryManager : MonoBehaviour
       {
         Debug.Log("Item doesnot found");
       }
+      bool check = playerInventory.ContainsKey("Axe");
+      Debug.Log(check);
 
    }
 }
