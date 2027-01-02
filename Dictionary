@@ -15,6 +15,14 @@ public class InventoryManager : MonoBehaviour
    Debug.Log(playerInventory["Shield"]);
     
 
+      if(playerInventory.TryGetValue("Golden sword",out int quantity))
+      {
+        Debug.Log(quantity);
+      }
+      else
+      {
+        Debug.Log("Item doesnot found");
+      }
 
    }
 }
