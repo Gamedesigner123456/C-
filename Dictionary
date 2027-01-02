@@ -29,5 +29,9 @@ public class InventoryManager : MonoBehaviour
        bool result = playerInventory.ContainsValue(3);
       Debug.Log(result);
 
+       Debug.Log("After Removing");
+      bool checks = playerInventory.ContainsKey("Axe");
+      Debug.Log(checks);
+
    }
 }
