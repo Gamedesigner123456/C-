@@ -26,5 +26,8 @@ public class InventoryManager : MonoBehaviour
       bool check = playerInventory.ContainsKey("Axe");
       Debug.Log(check);
 
+       bool result = playerInventory.ContainsValue(3);
+      Debug.Log(result);
+
    }
 }
