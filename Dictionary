@@ -1,0 +1,20 @@
+using UnityEngine;
+using System.Collections.Generic;
+
+public class InventoryManager : MonoBehaviour
+{
+   Dictionary<string,int> playerInventory = new Dictionary<string,int>();
+   void Start()
+   {
+   
+   playerInventory.Add("Axe",2);
+   playerInventory.Add("Health potion",2);
+   playerInventory.Add("Shield",1);
+
+
+   Debug.Log(playerInventory["Shield"]);
+    
+
+
+   }
+}
